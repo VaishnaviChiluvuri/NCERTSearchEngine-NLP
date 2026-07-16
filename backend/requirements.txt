@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+motor
+pymongo
+sentence-transformers
+faiss-cpu
+pymupdf
+nltk
+rank-bm25
+spacy
+pydantic
+python-multipart
